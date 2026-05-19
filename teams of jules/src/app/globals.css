@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teams-purple: #4B53BC;
+  --color-teams-purple-dark: #3B449B;
+  --color-teams-purple-light: #6264A7;
+  --color-teams-bg-dark: #201F1F;
+  --color-teams-bg-light: #F5F5F5;
+  --color-teams-border: #E1E1E1;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
